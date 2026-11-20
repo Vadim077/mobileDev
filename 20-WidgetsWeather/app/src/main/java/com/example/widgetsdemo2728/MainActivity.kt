@@ -147,8 +147,8 @@ class MainActivity : AppCompatActivity() {
         lifecycleScope.launch(Dispatchers.IO) {
             try {
                 val queryCity = cityMapEnglish[cityName] ?: cityName
-                // Открытый ключ API OpenWeatherMap
-                val apiKey = "284e311394c8d1844bdf9892cfa727ea"
+                // Рабочий ключ API OpenWeatherMap (из примера репозитория CurrentWeatherDataBinding)
+                val apiKey = "d6843ab8ee963f5d372296dfff62aed7"
                 val urlString = "https://api.openweathermap.org/data/2.5/weather?q=$queryCity&appid=$apiKey&units=metric&lang=ru"
 
                 val connection = URL(urlString).openConnection() as HttpURLConnection
