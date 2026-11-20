@@ -1,0 +1,66 @@
+[
+  {
+    "city": "Москва",
+    "tempC": -3.5,
+    "condition": "Пасмурно, небольшой снег",
+    "windSpeed": 4.5,
+    "windDirection": "Северо-западный (315°)",
+    "humidity": 82
+  },
+  {
+    "city": "Санкт-Петербург",
+    "tempC": 1.0,
+    "condition": "Облачно, дождь со снегом",
+    "windSpeed": 6.2,
+    "windDirection": "Западный (270°)",
+    "humidity": 88
+  },
+  {
+    "city": "Иркутск",
+    "tempC": -14.0,
+    "condition": "Ясно, морозно",
+    "windSpeed": 2.1,
+    "windDirection": "Северный (0°)",
+    "humidity": 65
+  },
+  {
+    "city": "Новосибирск",
+    "tempC": -9.0,
+    "condition": "Снегопад",
+    "windSpeed": 5.0,
+    "windDirection": "Северо-восточный (45°)",
+    "humidity": 78
+  },
+  {
+    "city": "Сочи",
+    "tempC": 14.5,
+    "condition": "Солнечно",
+    "windSpeed": 3.0,
+    "windDirection": "Юго-западный (225°)",
+    "humidity": 60
+  },
+  {
+    "city": "Владивосток",
+    "tempC": -1.0,
+    "condition": "Ветрено, переменная облачность",
+    "windSpeed": 8.5,
+    "windDirection": "Северный (10°)",
+    "humidity": 55
+  },
+  {
+    "city": "Казань",
+    "tempC": -4.0,
+    "condition": "Облачно",
+    "windSpeed": 3.8,
+    "windDirection": "Южный (180°)",
+    "humidity": 80
+  },
+  {
+    "city": "Лондон",
+    "tempC": 8.0,
+    "condition": "Небольшой дождь",
+    "windSpeed": 5.5,
+    "windDirection": "Юго-западный (240°)",
+    "humidity": 85
+  }
+]

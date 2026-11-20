@@ -8,3 +8,4 @@
 * [17-RandomFilmK](./17-RandomFilmK) — Случайный выбор фильма без повторений с локализацией
 * [18-PortraitLandscapePresentK2023](./18-PortraitLandscapePresentK2023) — Адаптация разметки для альбомной/портретной ориентации (SharedPreferences, Spinner)
 * [19-SnowflakesK](./19-SnowflakesK) — Падающие снежинки на Canvas с замедлением, блужданием (sin), разными оттенками (Color.rgb) и фоновым потоком (AsyncTask)
+* [20-WidgetsWeather](./20-WidgetsWeather) — Погодное приложение с CheckBox, Spinner, RadioButton, загрузкой данных из локального JSON и онлайн-запросами через OpenWeatherMap API на корутинах

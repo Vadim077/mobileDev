@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Погода</string>
+    <string name="select_city">Выберите город:</string>
+    <string name="unit_celsius">°C (Цельсий)</string>
+    <string name="unit_fahrenheit">°F (Фаренгейт)</string>
+    <string name="show_wind_direction">Показывать направление ветра</string>
+    <string name="temperature_label">Температура</string>
+    <string name="condition_label">Погода</string>
+    <string name="wind_speed_label">Скорость ветра</string>
+    <string name="wind_direction_label">Направление ветра</string>
+    <string name="humidity_label">Влажность</string>
+    <string name="btn_refresh_online">Обновить через OpenWeatherMap</string>
+
+    <string-array name="cities">
+        <item>Москва</item>
+        <item>Санкт-Петербург</item>
+        <item>Иркутск</item>
+        <item>Новосибирск</item>
+        <item>Сочи</item>
+        <item>Владивосток</item>
+        <item>Казань</item>
+        <item>Лондон</item>
+    </string-array>
+</resources>
