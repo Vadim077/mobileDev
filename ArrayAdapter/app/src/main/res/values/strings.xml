@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">PeopleListK</string>
+    <string name="hint_name">Введите имя (или оставьте пустым)</string>
+    <string name="btn_add_person">Добавить человека</string>
+
+    <string-array name="first_names">
+        <item>Александр</item>
+        <item>Максим</item>
+        <item>Дмитрий</item>
+        <item>Артём</item>
+        <item>Иван</item>
+        <item>Анна</item>
+        <item>Мария</item>
+        <item>Елена</item>
+        <item>Ольга</item>
+        <item>София</item>
+    </string-array>
+
+    <string-array name="last_names">
+        <item>Иванов</item>
+        <item>Петров</item>
+        <item>Сидоров</item>
+        <item>Смирнов</item>
+        <item>Кузнецов</item>
+        <item>Соколова</item>
+        <item>Волкова</item>
+        <item>Морозова</item>
+        <item>Новикова</item>
+        <item>Попова</item>
+    </string-array>
+</resources>

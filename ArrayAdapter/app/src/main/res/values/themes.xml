@@ -1,0 +1,6 @@
+<resources>
+    <style name="Base.Theme.ArrayAdapter" parent="Theme.Material3.DayNight.NoActionBar">
+    </style>
+
+    <style name="Theme.ArrayAdapter" parent="Base.Theme.ArrayAdapter" />
+</resources>
