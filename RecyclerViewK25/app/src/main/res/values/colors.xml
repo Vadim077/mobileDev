@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Палитра цветов Material Design -->
+    <color name="palette_red">#FFE53935</color>
+    <color name="palette_pink">#FFD81B60</color>
+    <color name="palette_purple">#FF8E24AA</color>
+    <color name="palette_deep_purple">#FF5E35B1</color>
+    <color name="palette_indigo">#FF3949AB</color>
+    <color name="palette_blue">#FF1E88E5</color>
+    <color name="palette_light_blue">#FF039BE5</color>
+    <color name="palette_cyan">#FF00ACC1</color>
+    <color name="palette_teal">#FF00897B</color>
+    <color name="palette_green">#FF43A047</color>
+    <color name="palette_light_green">#FF7CB342</color>
+    <color name="palette_lime">#FFC0CA33</color>
+    <color name="palette_yellow">#FFFDD835</color>
+    <color name="palette_amber">#FFFFB300</color>
+    <color name="palette_orange">#FFFB8C00</color>
+    <color name="palette_deep_orange">#FFF4511E</color>
+
+    <array name="palette_colors">
+        <item>@color/palette_red</item>
+        <item>@color/palette_pink</item>
+        <item>@color/palette_purple</item>
+        <item>@color/palette_deep_purple</item>
+        <item>@color/palette_indigo</item>
+        <item>@color/palette_blue</item>
+        <item>@color/palette_light_blue</item>
+        <item>@color/palette_cyan</item>
+        <item>@color/palette_teal</item>
+        <item>@color/palette_green</item>
+        <item>@color/palette_light_green</item>
+        <item>@color/palette_lime</item>
+        <item>@color/palette_yellow</item>
+        <item>@color/palette_amber</item>
+        <item>@color/palette_orange</item>
+        <item>@color/palette_deep_orange</item>
+    </array>
+</resources>
